@@ -1,4 +1,4 @@
-## Hi th# Aghata
+## Hi, I am Aghata
 
 Systems Analysis and Development (ADS) student with a focus on Cybersecurity and Software Development.
 
